@@ -1,0 +1,95 @@
+html,
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+input,
+div,
+span,
+form,
+p,
+textarea {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* 追加: ボックスモデルを扱いやすくします */
+}
+
+body {
+  font-family: "Hiragino Kaku Gothic ProN", sans-serif;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  /* justify-content: space-between; は今回は不要かもしれません */
+  border-bottom: 5px solid #31487a;
+  padding: 10px 15px; /* ヘッダーに少しパディングを追加 */
+}
+.header-logo {
+  display: flex; /* 子要素（spanとh2）を横並びにします */
+  align-items: center; /* 垂直方向で中央揃えにします */
+}
+
+.header-logo span {
+  margin-right: 10px; /* アイコンとテキストの間に10pxの隙間を作ります */
+  color: #31487a;
+}
+
+.header-logo h2 {
+  font-weight: normal;
+  font-size: 20px; /* タイトルのサイズ調整 */
+}
+
+.contact-form {
+  max-width: 600px; /* フォームの幅を小さくして、中央配置を分かりやすくする */
+  width: 100%;
+  padding: 20px 15px; /* 上下のパディングも追加 */
+  margin: 20px auto; /* 上下に余白を追加し、左右をautoで中央に */
+}
+
+.contact-form h1 {
+  font-weight: normal;
+  padding-bottom: 20px;
+  text-align: center; /* タイトルを中央揃えに */
+}
+
+.contact-form p {
+  padding-bottom: 5px; /* 余白を少し調整 */
+  font-size: 14px; /* フォントサイズを少し大きく */
+}
+
+input[type="email"], /* inputをタイプで指定 */
+input[type="text"],
+textarea {
+  width: 100%; /* 親要素(contact-form)いっぱいに広げる */
+  border: 1px solid #dee7ec;
+  font-size: 14px;
+  padding: 10px;
+  margin-bottom: 20px; /* 余白を少し調整 */
+}
+
+.contact-submit {
+  width: 200px; /* 幅を小さく設定 */
+  display: block; /* widthを設定するためにブロック要素に */
+  margin: 30px auto 0; /* 中央に配置するために左右をautoに */
+  background-color: #31487a;
+  font-size: 18px;
+  color: #fff;
+  padding: 10px 20px; /* パディングを調整して高さを制御 */
+  border: none; /* ボーダーを削除 */
+  border-radius: 5px; /* 角を丸くする */
+}
+
+.contact-submit:hover {
+  background-color: #192338;
+  transition: background-color 0.3s ease;
+  cursor: pointer; /* これでカーソルが人差し指の形に変わります */
+}
+
+/* お問い合わせ内容の入力欄（<textarea>）の高さを個別に設定 */
+textarea {
+  height: 200px; /* ここでお好みの高さを設定します (例: 200px) */
+}
